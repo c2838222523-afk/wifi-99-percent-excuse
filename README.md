@@ -6,7 +6,7 @@
 
 The router's one-line excuse at 99%:
 
-> You've let your cat sleep on me every night for months, so when your download hit 99% she rolled onto my power button and disconnected us both.
+> You've let your cat sleep on me for 99 nights; at 99% she rolled onto my power button. Blame the warm one.
 
 Writes that single line (at most 180 characters) to `/output/entry.txt`.
 
